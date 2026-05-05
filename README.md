@@ -116,13 +116,6 @@ Click **"Download CSV"** to export data for:
 * Mobile support
 * Cloud data storage
 * Personalized posture analytics
-
----
-
-## 👨‍💻 Authors
-
-ASEP 2 GROUP7 Project
-
 ---
 
 ## ⭐ If you like this project
